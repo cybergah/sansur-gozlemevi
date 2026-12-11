@@ -23,7 +23,7 @@
   },
   "Türk Telekom": {
    "engelli": 237,
-   "olcum": 57025,
+   "olcum": 57055,
    "site": 2077
   },
   "Türk Telekom Mobil": {
@@ -11490,7 +11490,7 @@
       "sonuc": "acik"
      },
      "Türk Telekom": {
-      "olcum": 29,
+      "olcum": 30,
       "sonuc": "acik"
      },
      "Türksat Kablo": {
@@ -11587,7 +11587,7 @@
      },
      "Türk Telekom": {
       "kesin": true,
-      "olcum": 27,
+      "olcum": 28,
       "sonuc": "dns"
      },
      "Türksat Kablo": {
@@ -11727,7 +11727,7 @@
      },
      "Türk Telekom": {
       "kesin": true,
-      "olcum": 27,
+      "olcum": 28,
       "sonuc": "dns"
      },
      "Türksat Kablo": {
@@ -11769,7 +11769,7 @@
      },
      "Türk Telekom": {
       "kesin": true,
-      "olcum": 27,
+      "olcum": 28,
       "sonuc": "dns"
      },
      "Türksat Kablo": {
@@ -12414,7 +12414,7 @@
       "sonuc": "acik"
      },
      "Türk Telekom": {
-      "olcum": 27,
+      "olcum": 28,
       "sonuc": "baglanti_kesildi"
      },
      "Türksat Kablo": {
@@ -12516,7 +12516,7 @@
       "sonuc": "acik"
      },
      "Türk Telekom": {
-      "olcum": 28,
+      "olcum": 29,
       "sonuc": "baglanti_kesildi"
      },
      "Türksat Kablo": {
@@ -36053,5 +36053,5 @@
    "son_olcum": "2026-12-10"
   }
  },
- "son_olcum": "2026-12-11T06:40:39+00:00"
+ "son_olcum": "2026-12-11T21:09:33+00:00"
 }
