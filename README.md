@@ -107,6 +107,10 @@ The measurements come from [OONI](https://ooni.org) volunteers, who test website
 - Only the home page is checked, so blocks on single articles or pages are not visible.
 - Tracking started on 17 November 2026.
 
+## 💬 Topluluk
+
+Soru, fikir ya da katkı için **[Cybergah Lab](https://t.me/cybergahlab)** Telegram grubuna gel: OSINT, siber güvenlik, gizlilik ve kendi bilgisayarında çalışan yapay zekâ üzerine konuşan Türkçe bir topluluk. Kürtçe bölümü de var.
+
 ## Lisans
 
 - Kod: MIT.
