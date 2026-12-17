@@ -1,5 +1,7 @@
 # Türkiye Sansür Gözlemevi
 
+[![Telegram: Cybergah Lab](https://img.shields.io/badge/Telegram-Cybergah%20Lab-26A5E4?logo=telegram&logoColor=white)](https://t.me/cybergahlab)
+
 Türkiye'de hangi sitelerin engelli olduğunu, **hangi operatörde**, **nasıl** ve **ne zamandan beri** engellendiğini her gün gösterir. Sonuçlar herkese açık bir sayfada yayınlanır: **https://cybergah.github.io/sansur-gozlemevi/**
 
 **[English below](#in-english)** · Sayfa İngilizce de okunabilir: **https://cybergah.github.io/sansur-gozlemevi/?lang=en**
