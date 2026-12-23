@@ -42,11 +42,14 @@ OPERATOR = {
     206375: "Netspeed",
 }
 
-# Bir operatörde engel kararı için gereken en az başarılı ölçüm ve anomali oranı.
-# OONI'nin engel sayfası parmak iziyle doğruladığı ("confirmed") tek ölçüm yeterlidir.
+# Bir operatörde engel kararı için gereken en az başarılı ölçüm ve sorunlu ölçüm oranı.
+# Sorunlu = anomali + OONI'nin engel sayfası parmak iziyle doğruladığı ("confirmed") ölçüm;
+# OONI bu ikisini ayrı sayar. Doğrulanmış ölçüm varsa eşik daha düşüktür, ama tek başına yetmez:
+# ölçümlerin çoğunda açılan site engelli sayılmaz.
 EN_AZ = 3
 EN_AZ_ORANLI = 5
 ORAN = 0.6
+ORAN_KESIN = 0.5
 
 YONTEM = {
     "dns": "dns",
@@ -134,16 +137,26 @@ def karar(siteler: list[str], sayim: list[dict], ornek: list[dict]) -> tuple[dic
     kapsam: Counter = Counter()  # operatör -> kararı verilebilen site sayısı
     for s in siteler:
         ops: dict[str, dict] = {}
+        az_olcum: set[str] = set()  # ölçümü tek başına karara yetmeyen ama engel sayfası görülen operatörler
         for op, c in tablo.get(s, {}).items():
-            if c["basarili"] < EN_AZ and not c["kesin"]:
-                continue
-            engelli = c["kesin"] > 0 or (c["basarili"] >= EN_AZ_ORANLI and c["anomali"] >= ORAN * c["basarili"])
+            if c["basarili"] < EN_AZ:
+                if not c["kesin"]:
+                    continue
+                az_olcum.add(op)
+            sorunlu = c["kesin"] + c["anomali"]
+            if c["kesin"]:
+                engelli = sorunlu >= ORAN_KESIN * c["basarili"]
+            else:
+                engelli = c["basarili"] >= EN_AZ_ORANLI and sorunlu >= ORAN * c["basarili"]
             if engelli:
                 yontem = tur[s][op].most_common(1) or sum(tur[s].values(), Counter()).most_common(1)
                 sonuc = yontem[0][0] if yontem else "engelli"
             else:
                 sonuc = "acik"
-            ops[op] = {"sonuc": sonuc, "olcum": c["olcum"], **({"kesin": True} if c["kesin"] else {})}
+            ops[op] = {"sonuc": sonuc, "olcum": c["olcum"], **({"kesin": True} if engelli and c["kesin"] else {})}
+        # Az ölçümlü operatör, engeli ancak yeterli ölçümü olan başka bir operatör de gösteriyorsa sayılır.
+        if not any(d["sonuc"] in isle.ENGEL for op, d in ops.items() if op not in az_olcum):
+            ops = {op: d for op, d in ops.items() if op not in az_olcum}
         kapsam.update(ops.keys())
         engelli_ops = {op: d for op, d in ops.items() if d["sonuc"] in isle.ENGEL}
         if engelli_ops:

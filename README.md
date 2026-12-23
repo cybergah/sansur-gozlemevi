@@ -12,8 +12,8 @@ Türkiye'de hangi sitelerin engelli olduğunu, **hangi operatörde**, **nasıl**
 
 1. **Toplama:** Her sabah GitHub Actions `ooni.py`'yi çalıştırır. Program OONI'den son 7 günün Türkiye web ölçümlerini alır: site ve operatör bazında ölçüm sayıları (tek sorgu) ve engel yöntemini görmek için son 3 günün anomali çıkan ölçümlerinden bir örnek.
 2. **Karar:** [Citizen Lab listesindeki](https://github.com/citizenlab/test-lists) yaklaşık 2.100 sitenin her biri için, her operatörde ayrı karar verilir:
-   - OONI ölçümde Türkiye'nin engel sayfasını gördüyse (parmak izi) tek ölçüm yeter. Bu **doğrulanmış** engeldir.
-   - Değilse en az 5 başarılı ölçümün %60'ında sorun çıkması gerekir. Bu **olası** engeldir.
+   - OONI en az bir ölçümde Türkiye'nin engel sayfasını gördüyse (parmak izi) ve başarılı ölçümlerin en az yarısında sorun varsa bu **doğrulanmış** engeldir. Operatörün 3'ten az ölçümü varsa sonucu ancak başka bir operatör de engeli gösteriyorsa sayılır.
+   - Engel sayfası görülmediyse en az 5 başarılı ölçümün %60'ında sorun çıkması gerekir. Bu **olası** engeldir.
    - Yalnızca ev ve mobil internet operatörleri sayılır: Türk Telekom, Türk Telekom Mobil, Superonline, Turkcell, Vodafone, TurkNet, Türksat Kablo ve Netspeed. Şirket, okul ve veri merkezi ağları kendi filtrelerini uyguladığı için sonucu bozar.
    - Engel yöntemi OONI'nin her ölçüm için yaptığı tahminden gelir: DNS, IP adresi, bağlantının kesilmesi (çoğunlukla site adına, SNI'ye göre) ya da sayfanın değiştirilmesi.
 3. **Geçmiş:** `isle.py` günün sonucunu `veri/gunluk/` klasörüne yazar ve `veri/durum.json` dosyasındaki geçmişi günceller. Geçmiş, her sitenin ne zaman engellendiğini ve ne zaman açıldığını tutar.
@@ -52,7 +52,7 @@ Bütün veriler JSON'dur. Alanların tam tanımı [`sema/`](sema/) klasöründek
 ```
 
 - **`sonuc`:** `acik`, `dns`, `ip_engeli`, `baglanti_kesildi`, `sayfa_degistirildi`, `engelli` (yöntem belirlenemedi) ya da `bilinmiyor` (yeterli ölçüm yok). `acik` ve `bilinmiyor` dışındakiler engel sayılır.
-- **`kesin`:** OONI en az bir ölçümde Türkiye'nin engel sayfasını gördü. Yoksa alan yazılmaz ve engel "olası" sayılır.
+- **`kesin`:** Site engelli ve OONI en az bir ölçümde Türkiye'nin engel sayfasını gördü. Yoksa alan yazılmaz ve engel "olası" sayılır.
 - **`operatorler`:** Yalnızca engelli sitelerde, operatör operatör sonuç ve ölçüm sayısı.
 - **`gecmis`:** Her gün değil, yalnızca engel durumu değişince yeni satır eklenir. Son satırın tarihi, şu anki durumun ne zamandan beri sürdüğünü gösterir.
 - **`kategori`:** Citizen Lab kategori kodudur, örneğin `NEWS`, `HUMR`, `POLR`, `LGBT`.
@@ -67,6 +67,7 @@ python dogrula.py
 
 ## Sınırlar
 
+- **23 Aralık 2026 düzeltmesi:** Önceden engel sayfası görülen tek ölçüm, siteyi engelli saymaya yetiyordu. Bu yüzden ölçümlerin çoğunda açılan bazı siteler engelli göründü. Kural değişti ve 17 Kasım'dan beri bütün günler yeniden hesaplandı. *(Correction, 23 December 2026: a single measurement with the block page used to be enough to mark a site as blocked. The rule was changed and every day since 17 November was recalculated.)*
 - Ölçümler gönüllülerden geldiği için her site her gün her operatörde ölçülmeyebilir. Küçük operatörlerde veri azdır; sayfadaki operatör tablosu kaç sitenin değerlendirilebildiğini gösterir.
 - Sonuç 7 günlük ölçümlere dayanır. Yeni bir engel ya da kaldırılan bir engel birkaç gün gecikmeyle görünebilir.
 - Yalnızca ana sayfaya bakılır. Tek bir haberin ya da sayfanın engellenmesi görünmez.
@@ -82,8 +83,8 @@ The measurements come from [OONI](https://ooni.org) volunteers, who test website
 
 1. **Collect:** every morning GitHub Actions runs `ooni.py`. It fetches the last 7 days of Turkish web measurements from the OONI API: counts per site and ISP (one query), plus a sample of the anomalous measurements from the last 3 days to see the blocking method.
 2. **Decide:** for each of about 2,100 sites from the [Citizen Lab test lists](https://github.com/citizenlab/test-lists), a separate decision is made for each ISP:
-   - If OONI saw Turkey's block page (fingerprint) in a measurement, one measurement is enough. This is a **verified** block.
-   - Otherwise at least 60% of at least 5 successful measurements must show a problem. This is a **possible** block.
+   - If OONI saw Turkey's block page (fingerprint) in at least one measurement and at least half of the successful measurements show a problem, this is a **verified** block. An ISP with fewer than 3 measurements only counts if another ISP also shows the block.
+   - If no block page was seen, at least 60% of at least 5 successful measurements must show a problem. This is a **possible** block.
    - Only home and mobile ISPs are counted: Türk Telekom, Türk Telekom Mobil, Superonline, Turkcell, Vodafone, TurkNet, Türksat Kablo and Netspeed. Corporate, school and data-centre networks apply their own filters and would skew the result.
    - The blocking method comes from OONI's per-measurement analysis: DNS, IP address, connection cut (usually by site name, SNI) or page replaced.
 3. **History:** `isle.py` writes the day's result to `veri/gunluk/` and updates the history in `veri/durum.json`, which records when each site was blocked and unblocked.
@@ -95,7 +96,7 @@ The measurements come from [OONI](https://ooni.org) volunteers, who test website
 | Field | Meaning |
 |---|---|
 | `sonuc` | Result: `acik` (open), `dns`, `ip_engeli` (IP block), `baglanti_kesildi` (connection cut), `sayfa_degistirildi` (page replaced), `engelli` (blocked, method unclear), `bilinmiyor` (not enough data) |
-| `kesin` | Verified: OONI saw Turkey's block page |
+| `kesin` | Verified: the site is blocked and OONI saw Turkey's block page |
 | `operatorler` | Per-ISP results (ISP summary at the top level) |
 | `gecmis` | History |
 | `engelli` | Blocked |

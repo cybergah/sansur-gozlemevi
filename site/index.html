@@ -123,7 +123,7 @@
     <dt data-i18n="t_kesik">Bağlantı kesiliyor</dt><dd data-i18n="d_kesik">Bağlantı kuruluyor ama istek yolda kesiliyor. Türkiye'de bu çoğunlukla site adına (SNI) bakılarak yapılır.</dd>
     <dt data-i18n="t_sayfa">Sayfa değiştiriliyor</dt><dd data-i18n="d_sayfa">Sitenin sayfası yerine engel sayfası geliyor.</dd>
   </dl>
-  <p style="margin-top:16px" data-i18n="karar">Bir operatörde engel kararı için o operatörden en az 5 başarılı ölçümün çoğunda (%60) sorun çıkması gerekir. OONI, Türkiye'nin engel sayfasını ölçümde görürse tek ölçüm de yeter; bunlar "doğrulanmış" engeldir. Doğrulanmamış olası engeller ayrıca Türkiye dışındaki bir sunucudan denenir; orada da açılmayan site engelli sayılmaz.</p>
+  <p style="margin-top:16px" data-i18n="karar">Bir operatörde engel kararı için o operatörden en az 5 başarılı ölçümün çoğunda (%60) sorun çıkması gerekir. OONI en az bir ölçümde Türkiye'nin engel sayfasını görmüşse ölçümlerin yarısında sorun çıkması yeter; bunlar "doğrulanmış" engeldir. Doğrulanmamış olası engeller ayrıca Türkiye dışındaki bir sunucudan denenir; orada da açılmayan site engelli sayılmaz.</p>
   <p data-i18n="sinirlar">Sınırlar: Ölçümler gönüllülerden geldiği için her site her gün her operatörde ölçülmeyebilir. Küçük operatörlerde veri azdır. Yalnızca ana sayfaya bakılır; tek bir haberin ya da sayfanın engellenmesi görünmez.</p>
 
   <h2 data-i18n="veriler">Veriler</h2>
@@ -170,7 +170,7 @@ const EN = {
   d_kesik: "The connection is made but the request is cut on the way. In Turkey this is usually done by looking at the site name (SNI).",
   t_sayfa: "Page replaced",
   d_sayfa: "A block page is served instead of the site's page.",
-  karar: "To call a site blocked on an ISP, most (60%) of at least 5 successful measurements from that ISP must show a problem. If OONI sees Turkey's block page in a measurement, one measurement is enough; these are \"verified\" blocks. Unverified, possible blocks are also tested from a server outside Turkey; a site that does not load there either is not counted as blocked.",
+  karar: "To call a site blocked on an ISP, most (60%) of at least 5 successful measurements from that ISP must show a problem. If OONI saw Turkey's block page at least once, half of the measurements showing a problem is enough; these are \"verified\" blocks. Unverified, possible blocks are also tested from a server outside Turkey; a site that does not load there either is not counted as blocked.",
   sinirlar: "Limits: because measurements come from volunteers, not every site is measured on every ISP every day. Small ISPs have little data. Only the home page is checked, so a block on a single article or page is not visible.",
   veriler: "Data",
   veri_metni: 'Daily results, the status file, JSON schemas and the code are <a href="https://github.com/cybergah/sansur-gozlemevi">on GitHub</a>. Measurement data comes from <a href="https://ooni.org/data/">OONI</a> and the site list from <a href="https://github.com/citizenlab/test-lists">Citizen Lab</a>; both are licensed CC BY-NC-SA 4.0.',

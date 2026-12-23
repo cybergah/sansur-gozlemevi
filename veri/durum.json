@@ -12,24 +12,24 @@
    "site": 2059
   },
   "TurkNet": {
-   "engelli": 105,
+   "engelli": 104,
    "olcum": 8570,
-   "site": 1773
+   "site": 1772
   },
   "Turkcell": {
-   "engelli": 102,
+   "engelli": 97,
    "olcum": 3503,
-   "site": 306
+   "site": 301
   },
   "Türk Telekom": {
-   "engelli": 236,
+   "engelli": 218,
    "olcum": 63036,
    "site": 2090
   },
   "Türk Telekom Mobil": {
-   "engelli": 11,
+   "engelli": 10,
    "olcum": 213,
-   "site": 15
+   "site": 14
   },
   "Türksat Kablo": {
    "engelli": 137,
@@ -294,14 +294,9 @@
   "8kun.top": {
    "gecmis": [
     {
-     "engelli": true,
-     "sonuc": "dns",
-     "tarih": "2026-11-17"
-    },
-    {
      "engelli": false,
      "sonuc": "acik",
-     "tarih": "2026-11-24"
+     "tarih": "2026-11-17"
     },
     {
      "engelli": true,
@@ -406,44 +401,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-15"
     }
    ],
    "kategori": "NEWS",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 13,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Turkcell": {
-      "olcum": 10,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "olcum": 58,
-      "sonuc": "acik"
-     },
-     "Türk Telekom Mobil": {
-      "kesin": true,
-      "olcum": 1,
-      "sonuc": "engelli"
-     },
-     "Türksat Kablo": {
-      "olcum": 4,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "engelli"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -4318,29 +4280,24 @@
   "digg.com": {
    "gecmis": [
     {
-     "engelli": true,
-     "sonuc": "dns",
+     "engelli": false,
+     "sonuc": "acik",
      "tarih": "2026-11-17"
     },
     {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-11-26"
-    },
-    {
      "engelli": true,
      "sonuc": "dns",
-     "tarih": "2026-11-29"
+     "tarih": "2026-12-02"
     },
     {
      "engelli": false,
      "sonuc": "acik",
-     "tarih": "2026-12-12"
+     "tarih": "2026-12-09"
     },
     {
      "engelli": true,
      "sonuc": "dns",
-     "tarih": "2026-12-13"
+     "tarih": "2026-12-16"
     }
    ],
    "kategori": "CULTR",
@@ -4389,12 +4346,32 @@
     {
      "engelli": false,
      "sonuc": "acik",
-     "tarih": "2026-12-06"
+     "tarih": "2026-11-18"
     },
     {
      "engelli": true,
      "sonuc": "dns",
-     "tarih": "2026-12-07"
+     "tarih": "2026-11-20"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-11-21"
+    },
+    {
+     "engelli": true,
+     "sonuc": "dns",
+     "tarih": "2026-11-30"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-12-01"
+    },
+    {
+     "engelli": true,
+     "sonuc": "dns",
+     "tarih": "2026-12-09"
     }
    ],
    "kategori": "NEWS",
@@ -5594,9 +5571,8 @@
       "sonuc": "dns"
      },
      "Türk Telekom": {
-      "kesin": true,
       "olcum": 32,
-      "sonuc": "dns"
+      "sonuc": "acik"
      },
      "Türksat Kablo": {
       "kesin": true,
@@ -6522,14 +6498,9 @@
   "gaytoday.com": {
    "gecmis": [
     {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-11-17"
-    },
-    {
      "engelli": false,
      "sonuc": "acik",
-     "tarih": "2026-11-25"
+     "tarih": "2026-11-17"
     },
     {
      "engelli": true,
@@ -6596,6 +6567,16 @@
      "engelli": true,
      "sonuc": "dns",
      "tarih": "2026-11-17"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-11-30"
+    },
+    {
+     "engelli": true,
+     "sonuc": "dns",
+     "tarih": "2026-12-16"
     }
    ],
    "kategori": "NEWS",
@@ -6853,9 +6834,8 @@
       "sonuc": "dns"
      },
      "Türk Telekom": {
-      "kesin": true,
       "olcum": 31,
-      "sonuc": "dns"
+      "sonuc": "acik"
      },
      "Türksat Kablo": {
       "kesin": true,
@@ -8456,36 +8436,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "sayfa_degistirildi",
-     "tarih": "2026-12-19"
     }
    ],
    "kategori": "LGBT",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 10,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 32,
-      "sonuc": "sayfa_degistirildi"
-     },
-     "Türksat Kablo": {
-      "olcum": 4,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "sayfa_degistirildi"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -10065,9 +10020,34 @@
   "livestream.com": {
    "gecmis": [
     {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-11-17"
+    },
+    {
      "engelli": true,
      "sonuc": "dns",
-     "tarih": "2026-11-17"
+     "tarih": "2026-11-26"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-11-29"
+    },
+    {
+     "engelli": true,
+     "sonuc": "dns",
+     "tarih": "2026-11-30"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-12-03"
+    },
+    {
+     "engelli": true,
+     "sonuc": "dns",
+     "tarih": "2026-12-08"
     }
    ],
    "kategori": "MMED",
@@ -12293,16 +12273,6 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-11-21"
-    },
-    {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-11-28"
     }
    ],
    "kategori": "ENV",
@@ -13416,27 +13386,46 @@
      "engelli": true,
      "sonuc": "dns",
      "tarih": "2026-11-19"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-11-23"
+    },
+    {
+     "engelli": true,
+     "sonuc": "dns",
+     "tarih": "2026-11-25"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-12-05"
+    },
+    {
+     "engelli": true,
+     "sonuc": "dns",
+     "tarih": "2026-12-06"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-12-07"
+    },
+    {
+     "engelli": true,
+     "sonuc": "dns",
+     "tarih": "2026-12-08"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-12-20"
     }
    ],
    "kategori": "COMM",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 7,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "kesin": true,
-      "olcum": 3,
-      "sonuc": "dns"
-     },
-     "Türk Telekom": {
-      "olcum": 14,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "dns"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -15850,36 +15839,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-11-26"
     }
    ],
    "kategori": "LGBT",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 11,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 31,
-      "sonuc": "engelli"
-     },
-     "Türksat Kablo": {
-      "olcum": 4,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "engelli"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -17447,28 +17411,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-03"
     }
    ],
    "kategori": "GMB",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 17,
-      "sonuc": "engelli"
-     }
-    },
-    "sonuc": "engelli"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -17707,8 +17654,8 @@
     },
     {
      "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-05"
+     "sonuc": "ip_engeli",
+     "tarih": "2026-12-16"
     }
    ],
    "kategori": "ALDR",
@@ -18482,27 +18429,16 @@
      "engelli": true,
      "sonuc": "baglanti_kesildi",
      "tarih": "2026-12-14"
+    },
+    {
+     "engelli": false,
+     "sonuc": "acik",
+     "tarih": "2026-12-18"
     }
    ],
    "kategori": "FILE",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 3,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 3,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 11,
-      "sonuc": "dns"
-     }
-    },
-    "sonuc": "dns"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -19374,48 +19310,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "baglanti_kesildi",
-     "tarih": "2026-11-25"
-    },
-    {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-12-04"
-    },
-    {
-     "engelli": true,
-     "sonuc": "sayfa_degistirildi",
-     "tarih": "2026-12-06"
-    },
-    {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-12-13"
-    },
-    {
-     "engelli": true,
-     "sonuc": "ip_engeli",
-     "tarih": "2026-12-14"
     }
    ],
    "kategori": "PORN",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 19,
-      "sonuc": "sayfa_degistirildi"
-     }
-    },
-    "sonuc": "sayfa_degistirildi"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -19995,28 +19894,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-05"
     }
    ],
    "kategori": "ALDR",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 19,
-      "sonuc": "engelli"
-     }
-    },
-    "sonuc": "engelli"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -21039,14 +20921,9 @@
   "www.cyber-pirates.org": {
    "gecmis": [
     {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-11-17"
-    },
-    {
      "engelli": false,
      "sonuc": "acik",
-     "tarih": "2026-11-21"
+     "tarih": "2026-11-17"
     }
    ],
    "kategori": "HACK",
@@ -21719,28 +21596,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "sayfa_degistirildi",
-     "tarih": "2026-12-06"
     }
    ],
    "kategori": "ALDR",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 19,
-      "sonuc": "sayfa_degistirildi"
-     }
-    },
-    "sonuc": "sayfa_degistirildi"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -22140,7 +22000,7 @@
    "gecmis": [
     {
      "engelli": true,
-     "sonuc": "baglanti_kesildi",
+     "sonuc": "dns",
      "tarih": "2026-11-17"
     }
    ],
@@ -23442,51 +23302,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-11-29"
-    },
-    {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-12-11"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-12"
     }
    ],
    "kategori": "LGBT",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 10,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Turkcell": {
-      "kesin": true,
-      "olcum": 1,
-      "sonuc": "engelli"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 30,
-      "sonuc": "engelli"
-     },
-     "Türksat Kablo": {
-      "olcum": 3,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "engelli"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -23614,9 +23434,8 @@
       "sonuc": "dns"
      },
      "Türk Telekom": {
-      "kesin": true,
       "olcum": 31,
-      "sonuc": "dns"
+      "sonuc": "acik"
      },
      "Türksat Kablo": {
       "kesin": true,
@@ -24627,32 +24446,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "sayfa_degistirildi",
-     "tarih": "2026-12-16"
     }
    ],
    "kategori": "HACK",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 6,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 3,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 13,
-      "sonuc": "engelli"
-     }
-    },
-    "sonuc": "engelli"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -25152,36 +24950,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "sayfa_degistirildi",
-     "tarih": "2026-12-05"
     }
    ],
    "kategori": "ANON",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 10,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 31,
-      "sonuc": "baglanti_kesildi"
-     },
-     "Türksat Kablo": {
-      "olcum": 3,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "baglanti_kesildi"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -25594,59 +25367,14 @@
   "www.ifge.org": {
    "gecmis": [
     {
-     "engelli": true,
-     "sonuc": "engelli",
+     "engelli": false,
+     "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-11-18"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-11-28"
-    },
-    {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-12-12"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-13"
     }
    ],
    "kategori": "LGBT",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 12,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Turkcell": {
-      "kesin": true,
-      "olcum": 1,
-      "sonuc": "engelli"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 32,
-      "sonuc": "engelli"
-     },
-     "Türksat Kablo": {
-      "olcum": 3,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "engelli"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -26724,49 +26452,14 @@
   "www.kamusaati.com": {
    "gecmis": [
     {
-     "engelli": true,
-     "sonuc": "baglanti_kesildi",
-     "tarih": "2026-11-17"
-    },
-    {
      "engelli": false,
      "sonuc": "acik",
-     "tarih": "2026-11-25"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-13"
+     "tarih": "2026-11-17"
     }
    ],
    "kategori": "NEWS",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 12,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Turkcell": {
-      "kesin": true,
-      "olcum": 1,
-      "sonuc": "sayfa_degistirildi"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 32,
-      "sonuc": "sayfa_degistirildi"
-     },
-     "Türksat Kablo": {
-      "olcum": 3,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "sayfa_degistirildi"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -27122,49 +26815,14 @@
   "www.kurdishherald.com": {
    "gecmis": [
     {
-     "engelli": true,
-     "sonuc": "baglanti_kesildi",
-     "tarih": "2026-11-17"
-    },
-    {
      "engelli": false,
      "sonuc": "acik",
-     "tarih": "2026-11-18"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-13"
+     "tarih": "2026-11-17"
     }
    ],
    "kategori": "HUMR",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 12,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Turkcell": {
-      "kesin": true,
-      "olcum": 1,
-      "sonuc": "sayfa_degistirildi"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 31,
-      "sonuc": "sayfa_degistirildi"
-     },
-     "Türksat Kablo": {
-      "olcum": 3,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "sayfa_degistirildi"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -27449,28 +27107,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-11-22"
     }
    ],
    "kategori": "PORN",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 19,
-      "sonuc": "engelli"
-     }
-    },
-    "sonuc": "engelli"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -31929,51 +31570,11 @@
      "engelli": false,
      "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": true,
-     "sonuc": "ip_engeli",
-     "tarih": "2026-11-24"
-    },
-    {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-12-15"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-17"
     }
    ],
    "kategori": "LGBT",
    "son": {
-    "kesin": true,
-    "operatorler": {
-     "Superonline": {
-      "olcum": 12,
-      "sonuc": "acik"
-     },
-     "TurkNet": {
-      "olcum": 5,
-      "sonuc": "acik"
-     },
-     "Turkcell": {
-      "kesin": true,
-      "olcum": 2,
-      "sonuc": "engelli"
-     },
-     "Türk Telekom": {
-      "kesin": true,
-      "olcum": 32,
-      "sonuc": "engelli"
-     },
-     "Türksat Kablo": {
-      "olcum": 4,
-      "sonuc": "acik"
-     }
-    },
-    "sonuc": "engelli"
+    "sonuc": "acik"
    },
    "son_olcum": "2026-12-21"
   },
@@ -32379,24 +31980,9 @@
   "www.sexandu.ca": {
    "gecmis": [
     {
-     "engelli": true,
-     "sonuc": "engelli",
+     "engelli": false,
+     "sonuc": "acik",
      "tarih": "2026-11-17"
-    },
-    {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-11-26"
-    },
-    {
-     "engelli": true,
-     "sonuc": "engelli",
-     "tarih": "2026-12-02"
-    },
-    {
-     "engelli": false,
-     "sonuc": "acik",
-     "tarih": "2026-12-11"
     }
    ],
    "kategori": "XED",

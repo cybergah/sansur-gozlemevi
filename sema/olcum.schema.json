@@ -14,7 +14,7 @@
     },
     "kesin": {
       "const": true,
-      "description": "OONI en az bir ölçümde Türkiye'nin engel sayfasını (parmak izi) gördü. Yoksa alan yazılmaz; engel 'olası' sayılır ve Türkiye dışından ayrıca denenir."
+      "description": "Site engelli ve OONI en az bir ölçümde Türkiye'nin engel sayfasını (parmak izi) gördü. Yoksa alan yazılmaz; engel 'olası' sayılır ve Türkiye dışından ayrıca denenir."
     },
     "operatorler": {
       "type": "object",
