@@ -23,7 +23,7 @@
   },
   "Türk Telekom": {
    "engelli": 222,
-   "olcum": 61548,
+   "olcum": 61552,
    "site": 2090
   },
   "Türk Telekom Mobil": {
@@ -30197,7 +30197,7 @@
      },
      "Türk Telekom": {
       "kesin": true,
-      "olcum": 32,
+      "olcum": 33,
       "sonuc": "baglanti_kesildi"
      },
      "Türksat Kablo": {
@@ -36347,5 +36347,5 @@
    "son_olcum": "2026-12-22"
   }
  },
- "son_olcum": "2026-12-23T11:42:02+00:00"
+ "son_olcum": "2026-12-23T19:38:48+00:00"
 }
