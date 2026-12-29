@@ -8,12 +8,12 @@
   },
   "Superonline": {
    "engelli": 205,
-   "olcum": 16534,
+   "olcum": 16535,
    "site": 2046
   },
   "TurkNet": {
    "engelli": 79,
-   "olcum": 6264,
+   "olcum": 6278,
    "site": 1042
   },
   "Turkcell": {
@@ -16001,7 +16001,7 @@
       "sonuc": "acik"
      },
      "TurkNet": {
-      "olcum": 66,
+      "olcum": 67,
       "sonuc": "acik"
      },
      "Turkcell": {
@@ -29796,7 +29796,7 @@
       "sonuc": "baglanti_kesildi"
      },
      "TurkNet": {
-      "olcum": 3,
+      "olcum": 4,
       "sonuc": "acik"
      },
      "Türk Telekom": {
@@ -36173,5 +36173,5 @@
    "son_olcum": "2026-12-28"
   }
  },
- "son_olcum": "2026-12-29T12:53:26+00:00"
+ "son_olcum": "2026-12-29T20:51:22+00:00"
 }
