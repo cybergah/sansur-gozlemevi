@@ -8,7 +8,7 @@
   },
   "Superonline": {
    "engelli": 205,
-   "olcum": 14547,
+   "olcum": 14548,
    "site": 2041
   },
   "TurkNet": {
@@ -7406,7 +7406,7 @@
     "operatorler": {
      "Superonline": {
       "kesin": true,
-      "olcum": 6,
+      "olcum": 7,
       "sonuc": "dns"
      },
      "TurkNet": {
@@ -36188,5 +36188,5 @@
    "son_olcum": "2026-12-29"
   }
  },
- "son_olcum": "2026-12-30T12:04:25+00:00"
+ "son_olcum": "2026-12-30T20:19:05+00:00"
 }
